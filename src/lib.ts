@@ -136,7 +136,7 @@ export async function answer(userId: ObjectId, question: string, history: { role
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      model: process.env.GROQ_MODEL || 'llama-3.3-70b-versatile',
+      model: process.env.GROQ_MODEL || 'qwen/qwen3.8-27b',
       max_tokens: 1000,
       temperature: 0,
       messages: [
